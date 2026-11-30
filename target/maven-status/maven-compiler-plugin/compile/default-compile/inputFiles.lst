@@ -1,0 +1,12 @@
+/home/fsweet/Documents/TaiwanMobileTest/src/main/java/com/example/auth/AuthApplication.java
+/home/fsweet/Documents/TaiwanMobileTest/src/main/java/com/example/auth/config/PasswordConfig.java
+/home/fsweet/Documents/TaiwanMobileTest/src/main/java/com/example/auth/controller/AuthController.java
+/home/fsweet/Documents/TaiwanMobileTest/src/main/java/com/example/auth/exception/EmailAlreadyExistsException.java
+/home/fsweet/Documents/TaiwanMobileTest/src/main/java/com/example/auth/exception/GlobalExceptionHandler.java
+/home/fsweet/Documents/TaiwanMobileTest/src/main/java/com/example/auth/exception/InvalidCredentialsException.java
+/home/fsweet/Documents/TaiwanMobileTest/src/main/java/com/example/auth/model/AuthRequest.java
+/home/fsweet/Documents/TaiwanMobileTest/src/main/java/com/example/auth/model/AuthResponse.java
+/home/fsweet/Documents/TaiwanMobileTest/src/main/java/com/example/auth/model/ErrorResponse.java
+/home/fsweet/Documents/TaiwanMobileTest/src/main/java/com/example/auth/model/User.java
+/home/fsweet/Documents/TaiwanMobileTest/src/main/java/com/example/auth/repository/UserRepository.java
+/home/fsweet/Documents/TaiwanMobileTest/src/main/java/com/example/auth/service/UserService.java

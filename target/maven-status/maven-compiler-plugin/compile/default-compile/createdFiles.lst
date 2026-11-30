@@ -1,0 +1,12 @@
+com/example/auth/controller/AuthController.class
+com/example/auth/exception/EmailAlreadyExistsException.class
+com/example/auth/repository/UserRepository.class
+com/example/auth/model/AuthResponse.class
+com/example/auth/service/UserService.class
+com/example/auth/model/User.class
+com/example/auth/config/PasswordConfig.class
+com/example/auth/exception/InvalidCredentialsException.class
+com/example/auth/model/ErrorResponse.class
+com/example/auth/AuthApplication.class
+com/example/auth/exception/GlobalExceptionHandler.class
+com/example/auth/model/AuthRequest.class
